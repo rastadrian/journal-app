@@ -31,4 +31,28 @@ This is a React-based web application built with TypeScript and Vite. It's a sta
 - ESLint with React hooks and React refresh plugins
 - Default template shows a basic counter component with Vite and React logos
 
-The application is a clean starter template with no modifications beyond the standard Vite React template setup, making it a base for building more complex React applications.
+## Implementation Plan for Journal App
+
+The application is being updated to implement a journaling web application with the following functionality:
+
+### User Interface Requirements
+- Main page shows an editor on the left for inputting journal log entries
+- Grid on the right side displays all saved log entries
+- Each entry should display content, type, labels, and people as badges
+
+### API Integration Requirements
+- POST request to http://localhost:8080/journal with payload: { "content" : "" }
+- GET request to http://localhost:8080/journal to fetch all entries
+- Response format: { "id" : UUID, "content" : "", type: "", context: { "labels": [], "people" : [] } }
+
+### Implementation Approach
+1. Create a journal entry form component with content input and submit button
+2. Implement state management for journal entries
+3. Add API service for communicating with the backend
+4. Create journal entry card component for displaying entries
+5. Implement grid layout for displaying all entries
+6. Add proper error handling and loading states
+
+The application should be built as a React component with TypeScript types, using the existing Vite + React + TypeScript setup as a foundation.
+
+The current implementation is a basic template that will need to be extended with the journaling functionality as described in the requirements.
