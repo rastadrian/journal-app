@@ -113,7 +113,7 @@ function App() {
                 <p className="text-gray-600 dark:text-gray-400">No journal entries yet. Create your first entry!</p>
               </div>
             ) : (
-              <div className="grid grid-cols-1 gap-">
+              <div className="grid grid-cols-1 gap-4">
                 {entries.map(entry => (
                   <JournalEntryCard key={entry.id} entry={entry} />
                 ))}
