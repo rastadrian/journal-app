@@ -20,7 +20,7 @@ const JournalEntryForm: React.FC<JournalEntryFormProps> = ({ onSubmit }) => {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="mb-6">
+    <form onSubmit={handleSubmit} className="h-screen">
       <div className="mb-4">
         <label htmlFor="content" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1">
           Journal Entry

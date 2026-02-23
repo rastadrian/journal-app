@@ -7,7 +7,7 @@ interface JournalEntryCardProps {
 
 const JournalEntryCard: React.FC<JournalEntryCardProps> = ({ entry }) => {
   return (
-    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 mb-4">
+    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 mb-4 mr-4">
       <div className="flex justify-between items-start">
         <h3 className="text-lg font-semibold text-gray-900 dark:text-white">{entry.type}</h3>
       </div>
